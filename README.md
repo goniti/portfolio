@@ -268,4 +268,4 @@ Report vulnerabilities privately: see [SECURITY.md](SECURITY.md).
 
 ---
 
-Generated with [rust-wizard](https://github.com/goniti/boilderplate-goniti) on 2026-10-13.
+Generated with [Guardsmith](https://github.com/goniti/guardsmith) (then named rust-wizard) on 2026-10-13.
