@@ -15,6 +15,11 @@ overrides:
   'compression@<1.8.2': ^1.8.2
   'tmp@<0.2.6': ^0.2.6
   'uuid@<11.1.1': ^11.1.1
+  # Patched majors where the parent has no release on them yet: glob for Storybook's
+  # `@joshwooding/vite-plugin-react-docgen-typescript` 0.7 (pinned by `@storybook/react-vite` 10),
+  # minimatch for the Sanity CLI's `@oclif/core` 4. Dev-time only.
+  'glob@>=13.0.0 <14.0.6': ^14.0.6
+  'minimatch@>=10.0.0 <11.0.8': ^11.0.8
 
 auditConfig:
   ignoreGhsas:
