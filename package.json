@@ -49,7 +49,7 @@
     "goniui": "^0.1.0",
     "groq": "^6.28.2",
     "lucide-react": "^1.94.0",
-    "motion": "^14.14.0",
+    "motion": "^15.0.3",
     "next": "^16.5.3",
     "portfolio-content-model": "workspace:*",
     "react": "^19.3.1",
